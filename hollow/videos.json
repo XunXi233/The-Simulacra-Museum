@@ -1,0 +1,47 @@
+[
+  {
+    "material": "screen_04",
+    "url": "./hollow/videos/4.mp4",
+    "strength": 1
+  },
+  {
+    "material": "screen_05",
+    "url": "./hollow/videos/3.mp4",
+    "strength": 1
+  },
+  {
+    "material": "screen_07",
+    "url": "./hollow/videos/6.mp4",
+    "strength": 1
+  },
+  {
+    "material": "screen_08",
+    "url": "./hollow/videos/2.mp4",
+    "strength": 1
+  },
+  {
+    "material": "screen_08.001",
+    "url": "./hollow/videos/vecteezy_abstract-digital-glitch-background-with-colorful-horizontal_73739538.mp4",
+    "strength": 2.299999952316284
+  },
+  {
+    "material": "screen_10",
+    "url": "./hollow/videos/1.mp4",
+    "strength": 1
+  },
+  {
+    "material": "Sreen_02",
+    "url": "./hollow/videos/7.mp4",
+    "strength": 1
+  },
+  {
+    "material": "sreen_03",
+    "url": "./hollow/videos/5.mp4",
+    "strength": 1
+  },
+  {
+    "material": "材质.001",
+    "url": "./hollow/videos/vecteezy_system-error-text-animation-on-black-background_46630510.mp4",
+    "strength": 1
+  }
+]

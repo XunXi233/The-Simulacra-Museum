@@ -1,0 +1,175 @@
+[
+  {
+    "material": "Graswald_CreepingBentgrass_Low_Cycles/Eevee.002",
+    "textures": [
+      "tex_dry.png.002",
+      "CreepingBentgrass_Old_COLOR_Low.png.002",
+      "CreepingBentgrass_COLOR_Low.png.002"
+    ]
+  },
+  {
+    "material": "Graswald_CreepingBentgrass_Low_Cycles/Eevee.004",
+    "textures": [
+      "tex_dry.png.004",
+      "CreepingBentgrass_Old_COLOR_Low.png.004",
+      "CreepingBentgrass_COLOR_Low.png.004"
+    ]
+  },
+  {
+    "material": "Graswald_CreepingBentgrass_Low_Cycles/Eevee.005",
+    "textures": [
+      "tex_dry.png.005",
+      "CreepingBentgrass_Old_COLOR_Low.png.005",
+      "CreepingBentgrass_COLOR_Low.png.005"
+    ]
+  },
+  {
+    "material": "Graswald_CreepingBentgrass_Low_Cycles/Eevee.006",
+    "textures": [
+      "tex_dry.png.006",
+      "CreepingBentgrass_Old_COLOR_Low.png.006",
+      "CreepingBentgrass_COLOR_Low.png.006"
+    ]
+  },
+  {
+    "material": "Graswald_CreepingBentgrass_Low_Cycles/Eevee.011",
+    "textures": [
+      "tex_dry.png.011",
+      "CreepingBentgrass_Old_COLOR_Low.png.011",
+      "CreepingBentgrass_COLOR_Low.png.011"
+    ]
+  },
+  {
+    "material": "M_Sky_Panning_Clouds2",
+    "textures": [
+      "Image_0",
+      "kloofendal_48d_partly_cloudy_puresky_1k.exr",
+      "table_mountain_2_puresky_1k.exr"
+    ]
+  },
+  {
+    "material": "Material",
+    "textures": [
+      "Image_0.001",
+      "Image_1"
+    ]
+  },
+  {
+    "material": "ostfriedhof-engel-model2-meshmixer-metashape",
+    "textures": [
+      "Image_0.002"
+    ]
+  },
+  {
+    "material": "painted_plaster_wall",
+    "textures": [
+      "painted_plaster_wall_disp.png",
+      "painted_plaster_wall_diff.png",
+      "painted_plaster_wall_rough.png",
+      "painted_plaster_wall_nor_gl.png"
+    ]
+  },
+  {
+    "material": "Rock",
+    "textures": [
+      "Rock_Displacement.jpg",
+      "Rock_Normal.jpg",
+      "Rock_Roughness.jpg",
+      "Rock_Albedo.jpg",
+      "Rock_AO.jpg"
+    ]
+  },
+  {
+    "material": "Rock.001",
+    "textures": [
+      "Rock_Displacement.jpg",
+      "Rock_Normal.jpg",
+      "Rock_Roughness.jpg",
+      "Rock_Albedo.jpg",
+      "Rock_AO.jpg"
+    ]
+  },
+  {
+    "material": "Stone",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "Stone.001",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "Stone.002",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "Stone.003",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "Stone.004",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "Stone.005",
+    "textures": [
+      "stone-9_normal.png",
+      "stone-9_bump.png",
+      "stone-9_smooth.png",
+      "SurfaceImperfections003_2K_var1.jpg",
+      "Scratches005_2K_var1.jpg",
+      "stone-9_diffuse.jpg"
+    ]
+  },
+  {
+    "material": "材质",
+    "textures": []
+  },
+  {
+    "material": "材质.003",
+    "textures": []
+  },
+  {
+    "material": "瓷砖精细石材切割001",
+    "textures": [
+      "TilesElaborateStoneCut001_COL_4K.jpg",
+      "TilesElaborateStoneCut001_DISP16_4K.jpg",
+      "TilesElaborateStoneCut001_GLOSS_4K.jpg",
+      "TilesElaborateStoneCut001_NRM16_4K.jpg"
+    ]
+  }
+]
