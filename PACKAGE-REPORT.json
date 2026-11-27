@@ -1,0 +1,38 @@
+{
+  "totalBytes": 551620035,
+  "largestFileBytes": 23468620,
+  "files": 86,
+  "base": "./",
+  "conversion": [
+    {
+      "name": "origin/scene01",
+      "parts": 7,
+      "verifiedBufferViews": 1742,
+      "verifiedBytes": 127121699
+    },
+    {
+      "name": "start/scene00",
+      "parts": 5,
+      "verifiedBufferViews": 127,
+      "verifiedBytes": 100101347
+    },
+    {
+      "name": "spectacle/scene03",
+      "parts": 4,
+      "verifiedBufferViews": 14502,
+      "verifiedBytes": 70493427
+    },
+    {
+      "name": "hyperreal/scene05",
+      "parts": 4,
+      "verifiedBufferViews": 3095,
+      "verifiedBytes": 64772279
+    },
+    {
+      "name": "refraction/scene02-web",
+      "parts": 3,
+      "verifiedBufferViews": 7153,
+      "verifiedBytes": 57095365
+    }
+  ]
+}
