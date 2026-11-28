@@ -1,0 +1,172 @@
+{
+  "mode": "original concurrent preload preserved",
+  "progress": "clamped 0–100%",
+  "originalBytes": 465167187,
+  "compressedBytes": 242697737,
+  "savedPercent": 47.82569712940651,
+  "losslessByteCheck": true,
+  "files": [
+    {
+      "path": "ending/rose.glb",
+      "originalBytes": 8760684,
+      "transferBytes": 8275720,
+      "sha256": "db624c5b6a821a2e668a01ae799f3d548b7bc378d125d9ee52765365c7610723"
+    },
+    {
+      "path": "hollow/remote-control.glb",
+      "originalBytes": 524992,
+      "transferBytes": 447665,
+      "sha256": "da67748d17db7fdf02bfa36ee89f14ecb22392c2b50d978f4a5f541838bb5d3b"
+    },
+    {
+      "path": "hollow/scene04.glb",
+      "originalBytes": 23468620,
+      "transferBytes": 16786654,
+      "sha256": "9b35119f36d44d157ffa91610dca37d303f00f81fd1ace562e1df1bdde20a0b8"
+    },
+    {
+      "path": "hyperreal/scene05-part-00.bin",
+      "originalBytes": 20269412,
+      "transferBytes": 11064860,
+      "sha256": "4dcba4b9f6dcc088e5fa84d63c73200ea7cf663000649c48eaad3ed660582030"
+    },
+    {
+      "path": "hyperreal/scene05-part-01.bin",
+      "originalBytes": 17070720,
+      "transferBytes": 11877130,
+      "sha256": "f038e677ec8cce6231ecc28fc92771e970767cdeeb30f0d9c3ff0c668dcf7e55"
+    },
+    {
+      "path": "hyperreal/scene05-part-02.bin",
+      "originalBytes": 20760424,
+      "transferBytes": 10516609,
+      "sha256": "3dc7b1b2981a829c99024725fe0fd0fe811b74cf3deaa6fd566dcf7aa51e004c"
+    },
+    {
+      "path": "hyperreal/scene05-part-03.bin",
+      "originalBytes": 6671736,
+      "transferBytes": 1783824,
+      "sha256": "11701a5ecf0f830633b21b5668e34239b29e22ef521afb6289a83f85688f4512"
+    },
+    {
+      "path": "origin/scene01-part-00.bin",
+      "originalBytes": 19886052,
+      "transferBytes": 9200301,
+      "sha256": "b0e5b1c15cce69e331b78ebe8b0b98488bd1d030ab0d94a9716a73a40197ca27"
+    },
+    {
+      "path": "origin/scene01-part-01.bin",
+      "originalBytes": 20354962,
+      "transferBytes": 5958794,
+      "sha256": "6db6451014c3375eb74b499240ae85e1cf4aa213e3f22a29d5c8d2a15f74b606"
+    },
+    {
+      "path": "origin/scene01-part-02.bin",
+      "originalBytes": 20048276,
+      "transferBytes": 6556447,
+      "sha256": "6e6d3a99ad553c234ec0e5d48898081aed61d0d8206b484d54e76a6af7bfb530"
+    },
+    {
+      "path": "origin/scene01-part-03.bin",
+      "originalBytes": 20582996,
+      "transferBytes": 6426950,
+      "sha256": "f6517ba8555d67cf5b997c99651fea43bcdba25f3c2bf9da601f2803ae06b3cc"
+    },
+    {
+      "path": "origin/scene01-part-04.bin",
+      "originalBytes": 20624484,
+      "transferBytes": 8118596,
+      "sha256": "8843274150754d89cc21ea362faf6814598da97f0dff4dda4dfe85b3e0c703f8"
+    },
+    {
+      "path": "origin/scene01-part-05.bin",
+      "originalBytes": 20430304,
+      "transferBytes": 13152820,
+      "sha256": "2f635705b084d86ee76d89fdf62670ea56cfa172e7330bca32e6ac946b0d2ed7"
+    },
+    {
+      "path": "origin/scene01-part-06.bin",
+      "originalBytes": 5194656,
+      "transferBytes": 2248997,
+      "sha256": "14277091705db37caf55018ab22a890b80adc9a4387b91f0f978e59523e37d96"
+    },
+    {
+      "path": "refraction/scene02-web-part-00.bin",
+      "originalBytes": 20593384,
+      "transferBytes": 15407066,
+      "sha256": "107042937e073c89a6da91ca6d4c993180d91bb05bef9ad1d89df78e94d1861a"
+    },
+    {
+      "path": "refraction/scene02-web-part-01.bin",
+      "originalBytes": 20953412,
+      "transferBytes": 18023272,
+      "sha256": "c0b0128345df839a315e2e050ce75703f3c04e0400cba6ffa7548ccab4e1e144"
+    },
+    {
+      "path": "refraction/scene02-web-part-02.bin",
+      "originalBytes": 15548636,
+      "transferBytes": 4373080,
+      "sha256": "3062a8eb880c818f6cd7cbae67e6d490d4b152efc29ee7e6001fda73f9a5142b"
+    },
+    {
+      "path": "refraction/scene02.glb",
+      "originalBytes": 12818176,
+      "transferBytes": 10027483,
+      "sha256": "07e7671efcc0987e6f08641ce3cde429013ca03f3f8603130b431b00770d2516"
+    },
+    {
+      "path": "spectacle/scene03-part-00.bin",
+      "originalBytes": 20368381,
+      "transferBytes": 9200553,
+      "sha256": "a91da4f816abbb26b4ca05979b374c9f4032df2e077c23a51a8ffd341d3305a4"
+    },
+    {
+      "path": "spectacle/scene03-part-01.bin",
+      "originalBytes": 20957088,
+      "transferBytes": 7252081,
+      "sha256": "6fc14b8cedb964468b08a27e3320e1dce3eecf88b6d884c0b94a2e04fe35e22a"
+    },
+    {
+      "path": "spectacle/scene03-part-02.bin",
+      "originalBytes": 20812324,
+      "transferBytes": 1693639,
+      "sha256": "fa7125dc0f17e39a4c2c71034d12b07a2fed8aff0ce713ee0f28ebb393aa8b4c"
+    },
+    {
+      "path": "spectacle/scene03-part-03.bin",
+      "originalBytes": 8366108,
+      "transferBytes": 1457830,
+      "sha256": "20487ae19d61face9cbea67d6be45726add9f13dd16daf3608bea9198f481f74"
+    },
+    {
+      "path": "start/scene00-part-00.bin",
+      "originalBytes": 20412572,
+      "transferBytes": 15365535,
+      "sha256": "361e6e7c9691278470875cba2d50cc61c19d13bcf68979cd4bfd72d5f0db333d"
+    },
+    {
+      "path": "start/scene00-part-01.bin",
+      "originalBytes": 20611012,
+      "transferBytes": 11600552,
+      "sha256": "75ace7d5c630feb84d602be8dc45003fdb0134d14c59886a08a6be34709fcbdd"
+    },
+    {
+      "path": "start/scene00-part-02.bin",
+      "originalBytes": 20544536,
+      "transferBytes": 10837144,
+      "sha256": "b4b69e0184ef2f4e110bb24c20753a0009e2e0fc839f7af7cd6a566520f222cc"
+    },
+    {
+      "path": "start/scene00-part-03.bin",
+      "originalBytes": 20594416,
+      "transferBytes": 11782293,
+      "sha256": "f6601db5f6541ed0a31f70cc4e4a54a762128991f8369b2f7d04f24258832867"
+    },
+    {
+      "path": "start/scene00-part-04.bin",
+      "originalBytes": 17938824,
+      "transferBytes": 13261842,
+      "sha256": "254dc5a2e7f2dadfa60d4b4fadda9b7b344c6b3047988a6c44e011fd3f27fb52"
+    }
+  ]
+}
